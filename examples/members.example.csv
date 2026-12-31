@@ -1,0 +1,6 @@
+id;first_name;last_name;email;gender;ip_address
+1;Ada;Martin;ada.martin@example.com;Female;192.0.2.10
+2;Bruno;Lefèvre;bruno.lefevre@example.org;Male;198.51.100.7
+3;Chloé;Dubois;chloe.dubois@example.net;Female;2001:db8::1
+4;Diego;Santos;diego.santos@example.com;Male;203.0.113.42
+5;Emma;Nguyen;emma.nguyen@example.org;Non-binary;192.0.2.99
